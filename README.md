@@ -30,6 +30,7 @@ The dataset contains order-level information, including:
 - Total Revenue
 - Total Gross Profit
 - Gross Profit Margin
+- Cost of Goods Sold (COGS)
 - Total Units Sold
 - Total Orders (Distinct Count)
 
@@ -43,7 +44,7 @@ The dataset contains order-level information, including:
 
 ## Interactive Features
 
-- Slicers for Product Category, Country.
+- Slicers for Product Category, Country, and Quarter.
 - Report Connections to synchronize filters across PivotTables.
 - Navigation buttons connecting the Dashboard, PivotTables, and Raw Data sheets.
 
